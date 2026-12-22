@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071d2b">
+  <meta name="description" content="منوی دیجیتال وال کافه">
+  <title>وال کافه | منوی دیجیتال</title>
+  <style>
+    :root{
+      --navy:#071d2b; --deep:#0b2939; --blue:#123d53; --ice:#dff4f7;
+      --mist:#a9d8e2; --gold:#c7b98c; --white:#f7fbfc; --muted:#a9c2ca;
+      --line:rgba(193,229,235,.16);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; color:var(--white); background:
+      radial-gradient(ellipse at 50% -10%, rgba(47,126,153,.28), transparent 48%),
+      linear-gradient(180deg,var(--navy),#061722 65%,#081d2a);
+      font-family:Tahoma,"Segoe UI",sans-serif; line-height:1.8;
+      min-height:100vh;
+    }
+    .wrap{width:min(760px,100%); margin:auto; padding:24px 18px 56px}
+    header{text-align:center;padding:22px 0 24px}
+    .whale{width:112px;height:76px;margin:0 auto 10px;display:block}
+    .eyebrow{font-size:11px;letter-spacing:5px;color:var(--mist);direction:ltr}
+    h1{font-family:Georgia,serif;font-size:clamp(34px,8vw,52px);font-weight:500;letter-spacing:2px;margin:2px 0 0;color:#e8f7f8}
+    .subtitle{font-size:12px;color:var(--muted);letter-spacing:2px;margin-top:2px}
+    .rule{height:1px;width:72px;background:var(--gold);margin:20px auto 0;opacity:.8}
+    .intro{text-align:center;color:#c5dce1;font-size:13px;margin:0 auto 26px;max-width:440px}
+    nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 auto 28px}
+    nav a{color:var(--ice);text-decoration:none;border:1px solid var(--line);border-radius:30px;padding:6px 13px;font-size:12px;transition:.2s}
+    nav a:hover{background:#16465d;border-color:#5d9daf}
+    section{margin:28px 0 34px;scroll-margin-top:16px}
+    .section-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+    .section-head:before,.section-head:after{content:"";height:1px;background:var(--line);flex:1}
+    h2{font-size:17px;font-weight:500;color:var(--mist);margin:0;white-space:nowrap;letter-spacing:.5px}
+    .en{font-family:Georgia,serif;font-size:10px;letter-spacing:2px;color:#7199a8;text-align:center;margin-top:-8px;margin-bottom:12px;direction:ltr}
+    .items{border-top:1px solid var(--line)}
+    .item{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 3px;border-bottom:1px solid var(--line)}
+    .name{font-size:14px;color:#edf7f8}
+    .price{font-size:12px;color:var(--gold);white-space:nowrap;min-width:76px;text-align:left}
+    .price.empty{color:#7696a2}
+    .note{text-align:center;color:#86aab5;font-size:11px;margin:28px 0 0}
+    footer{text-align:center;border-top:1px solid var(--line);padding-top:22px;margin-top:38px;color:#8fb1bc;font-size:11px}
+    footer strong{display:block;color:var(--mist);font-family:Georgia,serif;font-size:18px;font-weight:400;letter-spacing:3px;direction:ltr}
+    @media(min-width:600px){.wrap{padding-top:34px}.item{padding:13px 8px}.name{font-size:15px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <svg class="whale" viewBox="0 0 180 120" role="img" aria-label="نشان مینیمال نهنگ">
+        <path d="M22 69c13-23 39-35 70-32 21 2 37 12 49 27l20-13-5 25 7 22-24-11c-14 17-34 25-59 24-28-1-49-14-58-32-5-1-11-3-16-7 7-1 12-2 16-3z" fill="none" stroke="#a9d8e2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M76 37c-2-10 2-17 10-22 8 7 10 14 7 23" fill="none" stroke="#a9d8e2" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M85 13c-4-7 1-10 5-12M96 16c1-7 7-8 10-11" fill="none" stroke="#6fb4c5" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="124" cy="61" r="2.8" fill="#c7b98c"/>
+        <path d="M105 82c-9 5-20 6-29 3" fill="none" stroke="#6fb4c5" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <div class="eyebrow">W H A L E   C A F E</div>
+      <h1>وال کافه</h1>
+      <div class="subtitle">منوی کافه</div>
+      <div class="rule"></div>
+    </header>
+
+    <p class="intro">لحظه‌ای آرام، میان آبیِ دریا و عطر قهوه.</p>
+
+    <nav aria-label="دسته‌بندی منو">
+      <a href="#hot">بار گرم</a>
+      <a href="#tea">چای و دمنوش</a>
+      <a href="#cake">کیک و دسر</a>
+    </nav>
+
+    <section id="hot">
+      <div class="section-head"><h2>بار گرم</h2></div>
+      <div class="en">HOT BAR</div>
+      <div class="items">
+        <div class="item"><span class="name">اسپرسو</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">آمریکانو</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">لاته</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">هات چاکلت</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">آفوگاتو</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">کارامل ماکیاتو</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">شیرکاکائو</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">چای ماسالا</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">کاپوچینو</span><span class="price empty">قیمت</span></div>
+      </div>
+    </section>
+
+    <section id="tea">
+      <div class="section-head"><h2>چای و دمنوش</h2></div>
+      <div class="en">TEA & HERBAL INFUSIONS</div>
+      <div class="items">
+        <div class="item"><span class="name">چای سیاه</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">چای زعفرانی</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">چای زنجبیل</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">چای ترش</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">چای سبز</span><span class="price empty">قیمت</span></div>
+      </div>
+    </section>
+
+    <section id="cake">
+      <div class="section-head"><h2>کیک و دسر</h2></div>
+      <div class="en">CAKE & DESSERT</div>
+      <div class="items">
+        <div class="item"><span class="name">کیک روز</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">کیک شکلاتی</span><span class="price empty">قیمت</span></div>
+        <div class="item"><span class="name">کیک هویج</span><span class="price empty">قیمت</span></div>
+      </div>
+    </section>
+
+    <p class="note">برای اطلاع از موجودی روز، از کارکنان وال کافه بپرسید.</p>
+    <footer><strong>WHALE</strong>وال کافه · به وقت آرامش</footer>
+  </main>
+</body>
+</html>
